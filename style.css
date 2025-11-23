@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.one{
+    display: flex;
+    justify-content: space-between;
+}
+.chek{
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    border: 2px solid gray;
+}
+.chek:focus{
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: green;
+    border: none;
+    transition: 1s;
+}
+.star{
+    display: flex;
+    gap: 33px;
+}
+.inp{
+    width: 100px;
+    height: 40px;
+}
+.btn{
+    width: 40px;
+    height: 40px;
+}
+.num{
+    margin-top: 15px;
+}
